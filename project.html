@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мій улюблений проєкт</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body class="light-theme">
+
+    <header class="header">
+        <div class="container header-inner">
+            <div>
+                <h1>Мій улюблений проєкт</h1>
+                <p>3D-модель на сторінці</p>
+            </div>
+
+            <nav class="nav">
+                <a href="index.html">Головна</a>
+                <a href="#model">3D-модель</a>
+            </nav>
+
+            <button id="theme-btn" class="theme-btn">Темна тема</button>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="card project-section">
+            <h2>Проєкт з використанням 3D-моделі</h2>
+
+            <p>
+                Для демонстрації роботи з 3D-об'єктами на вебсторінці використано компонент
+                <code>&lt;model-viewer&gt;</code>. Він дозволяє вбудовувати інтерактивні 3D-моделі
+                без складної роботи з WebGL.
+            </p>
+
+            <p>
+                У цій роботі використовується демонстраційна 3D-модель з офіційних прикладів Google model-viewer.
+                Користувач може обертати модель, масштабувати її та переглядати з різних сторін.
+            </p>
+        </section>
+
+        <section id="model" class="card">
+            <h2>3D-модель</h2>
+
+            <model-viewer
+                class="model-box"
+                src="https://modelviewer.dev/shared-assets/models/Astronaut.glb"
+                alt="3D модель астронавта"
+                camera-controls
+                auto-rotate
+                shadow-intensity="1">
+            </model-viewer>
+
+            <p class="model-note">
+                Модель використовується як демонстраційний об'єкт з офіційних прикладів Google model-viewer.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 ILLIA YEROSHENKO</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
